@@ -11,6 +11,6 @@ Understanding user identification is an important foundation in Linux system adm
 
 ### Types of users in Linux
 
-Regular users : Use the system for everyday activities and applications.
+Regular users : Use the system for everyday activities and applications. 
 Root user: The suoer user account with extensive adminstrative privileges
 System Users: Accounts used to run background services and system processes.
