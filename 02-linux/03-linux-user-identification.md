@@ -210,6 +210,32 @@ The principle of least privilege states that users should receive only the permi
 
 This reduces unnecessary access and limits the potential impact of compromised accounts.
 
+whoami : Displays the current effective user name
+
+id : Displays UID, GID and group information
+
+groups : Displays group memberships
+
+who : Displays active login sessions
+
+id root : Displays root account identifiers.
+
+sudo whoami : Demonstrates execution with elevated privileges. 
+
+id -u : Displays the UID.
+
+id -g : Displays the primary GID.
+
+ID -nG : Displays groups names
+
+Linux user identification provides the foundation for understanding authentication, authorisation and access control. These concepts are essential for managing Linux systems securely and developing practical cybersecurity skills.
+
+_Learning environment: Linux Mint_
+
+
+
+
+
 
 
 
