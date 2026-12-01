@@ -81,6 +81,140 @@ id root : Displays the root account's identifiers.
 
  **#### Cybersecurity relevance:** User and group identifiers help when investigating account privileges, file ownership and access-control configurations.
 
+ #### 3.3 groups — Display group memberships
+
+groups : Displays the groups associated with the current user.
+
+Example output: angela sudo adm cdrom plugdev
+
+This is illustrative; actual group memberships depend on the system configuration.
+
+Common Linux groups include:
+
+sudo : Allows authorised users to execute administrative commands through sudo.
+
+adm : Often provides access to certain system logs.
+
+cdrom : Provides access to optical drive devices.
+
+plugdev : Provides access to certain removable devices.
+
+lpadmin : Printer administration.
+
+**#### Cybersecurity relevance:** Excessive group membership can give users more access than they need. Reviewing group memberships helps identify unnecessary privileges.
+
+#### 3.4 who — Display active login sessions
+
+who : Displays information about users currently logged into the system.
+
+Example output:
+
+angela   tty2   2026-11-30 08:30
+angela   pts/0  2026-11-30 09:15
+
+Illustrative output only.
+
+Username : Account associated with the session.
+
+TTY : Terminal associated with the login.
+
+Date and time : When the session started.
+
+A user may appear more than once if they have multiple active sessions.
+
+**#### Cybersecurity relevance:** Inspecting active login sessions can help with access monitoring and investigating unexpected logins.
+
+Note: who displays current login sessions; it is not a complete historical login record.
+
+#### 3.5 id root — Inspect the root account
+
+id root : Displays the user and group identifiers associated with the root account.
+
+Typical output: uid=0(root) gid=0(root) groups=0(root)
+
+The important detail is:
+
+#### UID 0 identifies the root superuser.
+
+Root has extensive administrative privileges, including the ability to manage users, modify protected system files and change system configurations.
+
+**#### Cybersecurity relevance:** Unauthorised access to root privileges can allow an attacker to gain extensive control over a Linux system.
+
+### 4. Understanding sudo
+
+sudo allows an authorised user to execute a command with elevated privileges.
+
+Example:
+
+sudo whoami
+
+Typical output: root
+
+Sudo is useful because it allows administrative tasks to be performed without requiring users to operate as root all the time.
+
+However, sudo should be used carefully because commands executed with elevated privileges can affect critical system resources.
+
+### 5. Practical Laboratory
+
+The following commands were used to explore user identity and group information on a Linux Mint system.
+
+whoami
+id
+groups
+who
+id root
+sudo whoami
+id -u
+id -g
+id -nG
+
+#### Practical objectives
+
+Identify the currently logged-in user.
+
+Examine the user's UID and GID.
+
+Inspect supplementary group memberships.
+
+Observe active login sessions.
+
+Examine the root account's identifiers.
+
+Compare normal user execution with elevated execution.
+
+Retrieve individual user and group identifiers.
+
+#### Practical observations
+
+The outputs of these commands provide insight into how Linux identifies users, organises group memberships and distinguishes ordinary user privileges from administrative privileges.
+
+# Actual command outputs should be documented using screenshots from the Linux Mint terminal.!!!!
+
+### 6. Cybersecurity Applications
+
+Understanding Linux user identification is important in several areas:
+
+**#### Access control:** Understanding which users can access particular resources.
+
+**#### Privilege management:** Identifying accounts with administrative privileges.
+
+**#### Security auditing:** Reviewing user and group memberships.
+
+**#### Incident investigation:** Examining account identities and active login sessions.
+
+**#### Privilege escalation analysis:** Understanding how excessive permissions can increase the impact of a compromised account.
+
+#### Principle of Least Privilege
+
+The principle of least privilege states that users should receive only the permissions necessary to perform their assigned responsibilities.
+
+This reduces unnecessary access and limits the potential impact of compromised accounts.
+
+
+
+
+
+
 
 
 
