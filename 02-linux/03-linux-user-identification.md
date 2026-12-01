@@ -16,3 +16,49 @@ Regular users : Use the system for everyday activities and applications.
 Root user: The suoer user account with extensive adminstrative privileges
 
 System Users: Accounts used to run background services and system processes.
+
+### 2. Understanding UID and GID
+
+Linux identifies users and groups using numerical identifiers.
+
+UID (User ID): A numerical identifier assigned to a user account.
+
+GID (Group ID): A numerical identifier assigned to a group.
+
+For example:
+
+uid=1000(angela) gid=1000(angela) groups=1000(angela),27(sudo)
+
+It indicates:
+
+The username is angela.
+
+The UID is 1000.
+
+The primary group has a GID of 1000.
+
+The user also belongs to the sudo group.
+
+Linux uses these numerical identifiers when managing file ownership and access permissions.
+
+### 3. User Identification Commands
+
+#### 3.1 whoami — Identify the current user
+
+whoami
+
+Displays the username associated with the current effective user identity.
+
+Example output: angela
+
+sudo whoami
+
+The typical output is: root
+
+This happens because the command is executed with elevated privileges.
+
+**#### Cybersecurity relevance**: Identifying the current user helps establish which account is executing commands and what level of access may be available.
+
+
+
+
