@@ -79,7 +79,7 @@ id -nG : Displays group names instead of numerical IDs.
 
 id root : Displays the root account's identifiers.
 
- ** Cybersecurity relevance:** User and group identifiers help when investigating account privileges, file ownership and access-control configurations.
+ **#### Cybersecurity relevance:** User and group identifiers help when investigating account privileges, file ownership and access-control configurations.
 
 
 
