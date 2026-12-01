@@ -198,7 +198,7 @@ Understanding Linux user identification is important in several areas:
 
 **Privilege management:** Identifying accounts with administrative privileges.
 
-**#### Security auditing:** Reviewing user and group memberships.
+**Security auditing:** Reviewing user and group memberships.
 
 **Incident investigation:** Examining account identities and active login sessions.
 
