@@ -59,6 +59,30 @@ This happens because the command is executed with elevated privileges.
 
 **#### Cybersecurity relevance**: Identifying the current user helps establish which account is executing commands and what level of access may be available.
 
+#### 3.2 id — Display user and group information
+
+id: Displays the current user's UID, primary GID and supplementary group memberships.
+
+Example output:
+
+uid=1000(angela) gid=1000(angela) groups=1000(angela),27(sudo)
+
+Useful variations:
+
+id -u : Displays the current user's UID.
+
+id -g : Displays the primary GID.
+
+id -G : Displays all group IDs.
+
+id -nG : Displays group names instead of numerical IDs.
+
+id root : Displays the root account's identifiers.
+
+**#### Cybersecurity relevance**: User and group identifiers help when investigating account privileges, file ownership and access-control configurations.
+
+
+
 
 
 
