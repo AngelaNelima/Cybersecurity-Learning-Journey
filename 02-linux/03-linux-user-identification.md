@@ -57,7 +57,7 @@ The typical output is: root
 
 This happens because the command is executed with elevated privileges.
 
-**#### Cybersecurity relevance**: Identifying the current user helps establish which account is executing commands and what level of access may be available.
+**Cybersecurity relevance:** Identifying the current user helps establish which account is executing commands and what level of access may be available.
 
 #### 3.2 id — Display user and group information
 
@@ -79,7 +79,7 @@ id -nG : Displays group names instead of numerical IDs.
 
 id root : Displays the root account's identifiers.
 
- **#### Cybersecurity relevance:** User and group identifiers help when investigating account privileges, file ownership and access-control configurations.
+ **Cybersecurity relevance:** User and group identifiers help when investigating account privileges, file ownership and access-control configurations.
 
  #### 3.3 groups — Display group memberships
 
@@ -101,7 +101,7 @@ plugdev : Provides access to certain removable devices.
 
 lpadmin : Printer administration.
 
-**#### Cybersecurity relevance:** Excessive group membership can give users more access than they need. Reviewing group memberships helps identify unnecessary privileges.
+**Cybersecurity relevance:** Excessive group membership can give users more access than they need. Reviewing group memberships helps identify unnecessary privileges.
 
 #### 3.4 who — Display active login sessions
 
@@ -122,7 +122,7 @@ Date and time : When the session started.
 
 A user may appear more than once if they have multiple active sessions.
 
-**#### Cybersecurity relevance:** Inspecting active login sessions can help with access monitoring and investigating unexpected logins.
+**Cybersecurity relevance:** Inspecting active login sessions can help with access monitoring and investigating unexpected logins.
 
 Note: who displays current login sessions; it is not a complete historical login record.
 
@@ -138,7 +138,7 @@ The important detail is:
 
 Root has extensive administrative privileges, including the ability to manage users, modify protected system files and change system configurations.
 
-**#### Cybersecurity relevance:** Unauthorised access to root privileges can allow an attacker to gain extensive control over a Linux system.
+**Cybersecurity relevance:** Unauthorised access to root privileges can allow an attacker to gain extensive control over a Linux system.
 
 ### 4. Understanding sudo
 
@@ -194,15 +194,15 @@ The outputs of these commands provide insight into how Linux identifies users, o
 
 Understanding Linux user identification is important in several areas:
 
-**#### Access control:** Understanding which users can access particular resources.
+**Access control:** Understanding which users can access particular resources.
 
-**#### Privilege management:** Identifying accounts with administrative privileges.
+**Privilege management:** Identifying accounts with administrative privileges.
 
 **#### Security auditing:** Reviewing user and group memberships.
 
-**#### Incident investigation:** Examining account identities and active login sessions.
+**Incident investigation:** Examining account identities and active login sessions.
 
-**#### Privilege escalation analysis:** Understanding how excessive permissions can increase the impact of a compromised account.
+**Privilege escalation analysis:** Understanding how excessive permissions can increase the impact of a compromised account.
 
 #### Principle of Least Privilege
 
