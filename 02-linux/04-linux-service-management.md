@@ -40,6 +40,41 @@ In simple terms:
 
 - systemctl is the command used to communicate with the manager.
 
+### 3. Listing Running Services
+
+#### Command
+
+systemctl list-units --type=service --state=running
+
+#### Explanation
+
+- systemctl communicates with systemd
+  
+- list -units displays loaded units
+  
+- --type=service filters the results to services.
+
+--state=running displays services currently running.
+
+#### Practical Observation
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
 
 
 
