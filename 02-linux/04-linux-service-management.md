@@ -58,6 +58,79 @@ systemctl list-units --type=service --state=running
 
 #### Practical Observation
 
+On my Linux Mint system, the command displayed 30 loaded service units, all showing active and running states.
+
+Some services observed included:
+
+accounts-daemon.service
+
+cron.service
+
+NetworkManager.service
+
+rsyslog.service
+
+systemd-resolved.service
+
+udisks2.service
+
+The services running on a Linux system depend on its configuration, installed software and hardware.
+
+#### Understang the output
+
+UNIT : Name of the service
+
+LOAD : Whether the unit definition has been loaded
+
+ACTIVE : High-level activation state
+
+SUB : More specific state of the unit
+
+DESCRIPTION: Brief explanation of the service
+
+### 4. Checking the Status of a Service
+
+#### Command
+
+systemctl status NetworkManager
+
+This command displays detailed information about the NetworkManager service.
+
+#### Actual observation from my Linux Mint system
+
+The service status showed:
+Loaded: loaded
+Active: active (running)
+Main PID: 756 (NetworkManager)
+Tasks: 4
+Memory: 3.4M
+
+#### Understanding the output
+
+**Loaded:** Indicates that systemd has loaded the service definition.
+
+**Active: active (running):** Indicates that NetworkManager was running when the command was executed.
+
+**Main PID: 756:** The process ID of the main NetworkManager process.
+
+**Tasks: 4:** The number of tasks associated with the service.
+
+**Memory: 3.4M:** The memory currently reported as being used by the service.
+
+The output also showed that NetworkManager had successfully established a network connection.
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
