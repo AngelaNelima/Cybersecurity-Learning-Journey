@@ -207,7 +207,7 @@ Configures the service to start automatically and starts it immediately.
 
 Also, controlling a service can affect system functionality. Always identify a service and understand its purpose before stopping or disabling it.
 
-#### 7. Practical Learning and Observations
+### 7. Practical Learning and Observations
 
 The following commands were used during this lesson:
 
@@ -232,6 +232,52 @@ systemctl is-enabled NetworkManager
 5. Its reported memory usage was approximately 3.4 MB.
 
 The service-control commands were also studied using cron as an example.
+
+### 8. Cybersecurity Relevance
+
+Understanding Linux services is important in cybersecurity for several reasons.
+
+**System monitoring:** Administrators inspect running services to understand what is operating on a computer.
+
+**Attack surface management:** Unnecessary services can expose additional entry points that attackers may attempt to exploit.
+
+**Persistence:** Attackers may attempt to configure malicious services to start automatically when a computer boots.
+
+**Incident investigation:** Unexpected services or changes to service configurations may indicate suspicious activity.
+
+**Availability:** Stopping essential services can interrupt network connectivity, logging, scheduled tasks or other system functions.
+
+A security-conscious administrator should understand which services are necessary, monitor their status and avoid running unnecessary services.
+
+### 9. Key Takeaways
+
+systemctl list-units --type=service --state=running : Lists running services
+
+systemctl status service_name : Displays service information
+
+systemctl is-active service_name : Checks whether a service is active
+
+systemctl is-enabled service_name : Checks whether it is enabled at boot
+
+sudo systemctl start service_name : Starts a service
+
+sudo systemctl stop service_name : Stops a service
+
+sudo systemctl restart service_name : Restarts a service
+
+sudo systemctl reload service_name : Reloads service configuration, if supported
+
+sudo systemctl enable service_name : Enables automatic startup
+
+sudo systemctl disable service_name : Disables automatic startup
+
+### Conclusion
+
+Linux services operate in the background to provide important system functions. Learning to inspect and manage them helps develop an understanding of Linux system administration, security monitoring and attack surface management.
+
+This lesson introduced systemd, systemctl, service status, startup configuration and basic service-control operations.
+
+**Learning environment:** Linux Mint
 
 
 
