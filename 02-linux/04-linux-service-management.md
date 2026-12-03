@@ -161,11 +161,117 @@ The systemctl command also allows administrators to control services.
 
 The following examples use cron as a real service name.
 
-Start a service
+#### Start a service
 
 sudo systemctl start cron
 
 Starts the cron service if it is not already running.
+
+#### Stop a service
+
+sudo systemctl stop cron
+
+Stops the cron service.
+
+#### Restart a service
+
+sudo systemctl restart cron
+
+Stops and starts the cron service again.
+
+#### Reload a service
+
+sudo systemctl reload service_name
+
+Requests that a service reload its configuration without a full restart, provided that the service supports this operation.
+
+#### Enable a service
+
+sudo systemctl enable cron
+
+Configures cron to start automatically during system boot.
+
+#### Disable a service
+
+sudo systemctl disable cron
+
+Removes its automatic-start configuration.
+
+#### Enable and start a service together
+
+sudo systemctl enable --now cron
+
+Configures the service to start automatically and starts it immediately.
+
+**Important:** service_name in a command example is a placeholder. It must be replaced with an actual service name. For example, use cron instead of typing service_name.
+
+Also, controlling a service can affect system functionality. Always identify a service and understand its purpose before stopping or disabling it.
+
+#### 7. Practical Learning and Observations
+
+The following commands were used during this lesson:
+
+systemctl list-units --type=service --state=running
+
+systemctl status NetworkManager
+
+systemctl is-active NetworkManager
+
+systemctl is-enabled NetworkManager
+
+#### Practical findings
+
+1. My Linux Mint system displayed 30 loaded service units in the running-services listing.
+
+2. NetworkManager was active and running.
+
+3. NetworkManager was enabled to start automatically during boot.
+
+4. Its main process ID was 756.
+
+5. Its reported memory usage was approximately 3.4 MB.
+
+The service-control commands were also studied using cron as an example.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
