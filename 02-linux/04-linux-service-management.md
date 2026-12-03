@@ -155,6 +155,20 @@ A service can be:
 
 - Inactive and disabled: not running and not configured to start automatically.
 
+### 6. Controlling Linux Services
+
+The systemctl command also allows administrators to control services.
+
+The following examples use cron as a real service name.
+
+Start a service
+
+sudo systemctl start cron
+
+Starts the cron service if it is not already running.
+
+
+
 
 
 
