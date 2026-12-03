@@ -119,6 +119,56 @@ Memory: 3.4M
 
 The output also showed that NetworkManager had successfully established a network connection.
 
+### 5. Understanding Active and Enabled
+
+These two terms describe different aspects of a service.
+
+Active describes whether the service is currently running.
+
+Enabled describes whether the service is configured to start automatically during system boot.
+
+#### Checking whether a service is active
+
+systemctl is-active NetworkManager
+
+My terminal returned: active
+
+This confirmed that NetworkManager was running.
+
+#### Checking whether a service is enabled
+
+systemctl is-enabled NetworkManager
+
+My terminal returned: enabled
+
+This confirmed that NetworkManager was configured to start automatically during boot.
+
+#### Key distinction
+
+A service can be:
+
+- Active and enabled: running now and configured to start at boot.
+
+- Active but disabled: running now but not configured to start automatically.
+
+- Inactive but enabled: not running now but configured to start at boot.
+
+- Inactive and disabled: not running and not configured to start automatically.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
