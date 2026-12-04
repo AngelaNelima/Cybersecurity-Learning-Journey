@@ -155,7 +155,130 @@ It helps prevent package information from untrusted or potentially tampered sour
 
 The error demonstrated the importance of digital signatures and public-key cryptography in Linux package management.
 
-**Practical observation:* Other repositories responded successfully, but the Spotify repository verification error meant the overall update operation was not completely successful.
+**Practical observation:** Other repositories responded successfully, but the Spotify repository verification error meant the overall update operation was not completely successful.
+
+### 6. Common APT Commands
+
+The following commands are useful when managing software packages.
+
+apt --version : Displays the installed APT version
+
+apt update : Refreshes package information
+
+apt upgrade : Installs available package upgrades
+
+apt list --upgradable : Lists packages with available upgrades
+
+apt list --installed : Lists installed packages
+
+apt search package_name : Searches for a package
+
+apt show package_name : Displays package information
+
+sudo apt install package_name : Installs a package
+
+sudo apt remove package_name : Removes an installed package
+
+**Note:** package_name is a placeholder. Replace it with the actual name of the package you want to manage.
+
+The installation, removal and upgrade commands are included as reference commands; they were not all executed during this practical exercise.
+
+### 7. Cybersecurity Relevance of Package Management
+
+Package management is an important part of maintaining a secure Linux system.
+
+#### Security patch management
+
+Software developers release updates to fix vulnerabilities. Installing security updates helps protect systems against known weaknesses.
+
+#### Software integrity
+
+Digital signatures help verify that package information comes from trusted sources.
+
+#### Supply-chain security
+
+Using trusted software repositories reduces the risk of installing malicious or tampered software.
+
+#### Vulnerability management
+
+Outdated software may contain known security vulnerabilities. Administrators should monitor available updates and apply relevant security patches.
+
+#### System maintenance
+
+Regular package management helps maintain software reliability, compatibility and system stability.
+
+### 8. Practical Commands and Observations
+
+The following commands were executed on my Linux Mint system:
+
+apt --version
+
+apt list --upgradable
+
+sudo apt update
+
+#### Practical findings
+
+1. The installed APT version was 2.8.3.
+
+2. The package listing showed several applications and system components with available upgrades.
+
+3. The AppArmor package had a newer version available.
+
+4. APT successfully contacted several configured software repositories.
+
+5. The Spotify repository returned a missing public key error: NO_PUBKEY 5384CE82BA52C83A.
+
+6. APT refused to trust the Spotify repository information because its signature could not be verified.
+
+### 9. Key Takeaways
+
+- APT is a package management tool used in Linux Mint.
+
+- Software repositories provide packages and package information.
+
+- apt update refreshes package information.
+
+- apt upgrade installs available package upgrades.
+
+- apt list --upgradable identifies packages with available upgrades.
+
+- Digital signatures help verify repository authenticity.
+
+- Keeping software updated is an important cybersecurity practice.
+
+#### Conclusion
+
+This lesson introduced Linux package management using APT.
+
+Through practical terminal exercises, I learned how to identify the APT version, list packages with available upgrades and refresh package information.
+
+The repository signature error also provided practical exposure to digital signatures, public-key cryptography and software supply-chain security.
+
+Learning environment: Linux Mint
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
