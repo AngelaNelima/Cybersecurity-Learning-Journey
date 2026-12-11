@@ -117,7 +117,13 @@ This displayed the computer's hostname.
 
 To close the SSH session: exit
 
+### 7. Generating an SSH key pair
 
+SSH supports key-based authentication, which uses a pair of cryptographic keys.
+
+- **Private key:** Kept secret on the user's computer.
+
+-  **Public key:** Can be shared with the remote computer.
 
 
 
