@@ -88,6 +88,37 @@ Purpose:
 
 - grep ':22' filters the results to show entries involving port 22.
 
+My output showed that SSH-related listening sockets were available on port 22 for IPv4 and IPv6.
+
+Port 22 is the default SSH port.
+
+### 6. Testing a local SSH connection
+
+Command: ssh angie@localhost
+
+Explanation:
+- ssh starts an SSH connection.
+
+- angie is the account being accessed.
+
+- localhost refers to the same computer.
+
+During the first connection, SSH asked me to verify the host's authenticity.
+
+After accepting the host key and providing the account password, I successfully logged in.
+
+I verified the session using: whoami
+
+Output: angie
+
+I also used: hostname
+
+This displayed the computer's hostname.
+
+To close the SSH session: exit
+
+
+
 
 
 
