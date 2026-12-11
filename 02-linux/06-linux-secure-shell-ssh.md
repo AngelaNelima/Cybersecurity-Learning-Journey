@@ -70,6 +70,26 @@ The output showed that the socket was active and listening.
 
 - ssh.socket listens for incoming SSH connections and can activate the service when a connection arrives.
 
+### 5. Checking whether SSH is listening on port 22
+
+Command: sudo ss -tlnp | grep ':22'
+
+Purpose:
+
+- ss displays socket information.
+
+- -t displays TCP connections.
+
+- -l displays listening sockets.
+
+- -n displays numerical addresses and port numbers.
+
+- -p displays associated processes.
+
+- grep ':22' filters the results to show entries involving port 22.
+
+
+
 
 
 
