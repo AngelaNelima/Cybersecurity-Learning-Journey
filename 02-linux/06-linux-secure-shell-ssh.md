@@ -17,3 +17,93 @@ It encrypts communication between the client and the remote computer, helping pr
 - Allows administrators to manage remote servers.
 
 - Provides the foundation for secure file transfers using SCP.
+
+### 2. Checking the SSH client version
+
+Command : ssh -V
+
+Purpose: 
+
+Displays the installed SSH client version.
+
+My terminal output confirmed that OpenSSH was installed.
+
+### 3.  Installing the OpenSSH server
+
+Initially, running:
+
+systemctl status ssh
+
+returned: Unit ssh.service could not be found
+
+This indicated that the SSH server service was not available on the system.
+
+I installed the OpenSSH server using:
+
+sudo apt install openssh-server
+
+This installed the server components needed to accept incoming SSH connections.
+
+### 4. Checking SSH service status
+
+Command: systemctl status ssh
+
+After installation, the output showed:
+
+- SSH service was loaded.
+
+- The service was initially inactive.
+
+- It was disabled, meaning it was not configured to start automatically in the usual way.
+
+- It was triggered by ssh.socket.
+
+I then checked the socket:
+
+systemctl status ssh.socket
+
+The output showed that the socket was active and listening.
+
+#### Understanding the difference:
+
+- ssh.service runs the SSH server process.
+
+- ssh.socket listens for incoming SSH connections and can activate the service when a connection arrives.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
