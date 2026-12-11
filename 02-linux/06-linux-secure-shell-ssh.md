@@ -139,9 +139,11 @@ The private key is id_ed25519.
 
 The public key is id_ed25519.pub.
 
-**Note:** -  Never upload or share your private SSH key. Only the public key should be copied to a remote system.
+**Note:** 
 
-          - Ed25519 is a modern, high-security public-key cryptographic algorithm used to create digital signatures and SSH keys
+- Never upload or share your private SSH key. Only the public key should be copied to a remote system.
+
+- Ed25519 is a modern, high-security public-key cryptographic algorithm used to create digital signatures and SSH keys
 
           
           
