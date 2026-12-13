@@ -253,7 +253,7 @@ scp : Transfers files securely
 
 ls -l : List files and their details
 
-###13. Learning outcome
+### 13. Learning outcome
 
 I installed and explored the OpenSSH server, examined its service and socket status, tested a local SSH connection, generated an Ed25519 key pair, configured key-based authentication, and successfully transferred a file using SCP.
 
