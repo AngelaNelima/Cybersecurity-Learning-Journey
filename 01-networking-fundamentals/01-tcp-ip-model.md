@@ -145,5 +145,3 @@ Some applications include:
 - Understanding TCP/IP provides a foundation for network security and troubleshooting.
 
 
-- TLS
-
